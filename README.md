@@ -1,5 +1,5 @@
 # Harshitha-first
-This is my first git repository that I have created to practice.
+This is my first git repository that I have created to practice.<br>
 Author - Palnati Harshitha
 
-learning git and github
+<i>learning git and github</i>
